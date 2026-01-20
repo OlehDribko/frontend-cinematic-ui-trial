@@ -1,0 +1,105 @@
+.footer {
+  position: relative;
+  padding-top: var(--header-offset);
+  min-height: 100vh;
+  min-height: 100svh;
+}
+
+.inner {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 10vh var(--pad-x) 14vh;
+  min-height: calc(100vh - var(--header-offset));
+  display: grid;
+  align-content: center;
+}
+
+.card {
+  border: 1px solid var(--hairline);
+  border-radius: 24px;
+  padding: 28px 26px;
+  background:
+    radial-gradient(900px 700px at 30% 25%, rgba(170,140,255,0.12), transparent 60%),
+    radial-gradient(800px 650px at 75% 75%, rgba(120,210,255,0.10), transparent 58%),
+    rgba(0,0,0,0.30);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 50px 140px rgba(0,0,0,0.55);
+}
+
+.kicker {
+  margin: 0;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.title {
+  margin: 10px 0 0;
+  font-weight: 620;
+  letter-spacing: -0.02em;
+  font-size: clamp(28px, 4vw, 52px);
+  line-height: 1.05;
+}
+
+.text {
+  margin: 14px 0 0;
+  opacity: 0.78;
+  line-height: 1.7;
+  max-width: 72ch;
+}
+
+.row {
+  margin-top: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.04);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.86;
+}
+
+.meta {
+  font-size: 12px;
+  opacity: 0.6;
+  letter-spacing: 0.06em;
+}
+
+@supports (height: 100dvh) {
+  .footer {
+    min-height: 100dvh;
+  }
+
+  .inner {
+    min-height: calc(100dvh - var(--header-offset));
+  }
+}
+
+@media (max-width: 560px) {
+  .inner {
+    padding: 8svh var(--pad-x) 12svh;
+  }
+
+  .card {
+    border-radius: 18px;
+    padding: 22px 18px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+}
+
